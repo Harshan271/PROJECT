@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Jack Sparrow avatar">
+  <defs>
+    <clipPath id="avatar-clip">
+      <circle cx="60" cy="60" r="58"/>
+    </clipPath>
+    <radialGradient id="bg-grad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#avatar-clip)">
+    <rect width="120" height="120" fill="url(#bg-grad)"/>
+
+    <!-- Back dreadlocks -->
+    <path d="M24 44 C18 65, 16 88, 20 108 L34 108 L34 46 Z" fill="#1F140F"/>
+    <path d="M96 44 C102 65, 104 88, 100 108 L86 108 L86 46 Z" fill="#1F140F"/>
+    <path d="M28 48 C23 68, 22 90, 26 110" stroke="#3B271D" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M92 48 C97 68, 98 90, 94 110" stroke="#3B271D" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M33 52 C30 70, 30 92, 33 108" stroke="#2D1D15" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M87 52 C90 70, 90 92, 87 108" stroke="#2D1D15" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+    <!-- Neck & Pirate Coat / Open Shirt -->
+    <rect x="49" y="82" width="22" height="22" rx="6" fill="#C98A5B"/>
+    <path d="M20 122 C22 100, 36 94, 49 94 L60 112 L71 94 C84 94, 98 100, 100 122 Z" fill="#1E293B"/>
+    <path d="M46 95 L60 114 L74 95 L67 93 L60 105 L53 93 Z" fill="#F1F5F9"/>
+    <path d="M32 98 L48 118 L43 122 L27 103 Z" fill="#334155"/>
+    <path d="M88 98 L72 118 L77 122 L93 103 Z" fill="#334155"/>
+
+    <!-- Face -->
+    <path d="M36 46 C36 32, 84 32, 84 46 L84 64 C84 80, 72 91, 60 92 C48 91, 36 80, 36 64 Z" fill="#E3A578"/>
+    <!-- Subtle cheekbone & jaw shading -->
+    <path d="M36 62 C38 78, 49 88, 60 89 C71 88, 82 78, 84 62 C82 73, 71 83, 60 84 C49 83, 38 73, 36 62 Z" fill="#CD8B5E" opacity="0.65"/>
+    <!-- Ears -->
+    <ellipse cx="35" cy="61" rx="3.5" ry="6" fill="#D59568"/>
+    <ellipse cx="85" cy="61" rx="3.5" ry="6" fill="#D59568"/>
+    <!-- Gold earring -->
+    <circle cx="34" cy="67" r="2.2" fill="none" stroke="#FBBF24" stroke-width="1.4"/>
+
+    <!-- Red Bandana Headband -->
+    <path d="M33 41 C40 31, 80 31, 87 41 L86 50 C74 46, 46 46, 34 50 Z" fill="#B91C1C"/>
+    <path d="M35 45 C48 42, 72 42, 85 45" stroke="#EF4444" stroke-width="1.6" fill="none" opacity="0.7"/>
+    <!-- Hanging bandana tail -->
+    <path d="M34 45 L24 56 L29 59 L36 49 Z" fill="#991B1B"/>
+
+    <!-- Dark Tricorn Hat -->
+    <path d="M36 34 C38 14, 52 10, 60 11 C68 10, 82 14, 84 34 Z" fill="#1C1917"/>
+    <path d="M22 33 C34 25, 48 34, 60 33 C72 34, 86 25, 98 33 C92 40, 76 41, 60 39 C44 41, 28 40, 22 33 Z" fill="#292524"/>
+    <path d="M24 33 C36 27, 48 35, 60 34 C72 35, 84 27, 96 33" stroke="#57534E" stroke-width="1.3" fill="none"/>
+
+    <!-- Dreadlock beads & trinkets -->
+    <circle cx="29" cy="65" r="2.6" fill="#FBBF24"/>
+    <rect x="88" y="69" width="5" height="4" rx="1" fill="#F5E6C8"/>
+    <circle cx="26" cy="82" r="2.4" fill="#F5E6C8"/>
+    <circle cx="94" cy="84" r="2.5" fill="#FBBF24"/>
+
+    <!-- Eyebrows (expressive raised smirk) -->
+    <path d="M42 54 Q49 50 55 54" stroke="#231712" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <path d="M65 53 Q71 48 78 52" stroke="#231712" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+
+    <!-- Kohl-lined Pirate Eyes -->
+    <ellipse cx="49" cy="59" rx="5.2" ry="3.4" fill="#111827"/>
+    <ellipse cx="49" cy="59" rx="3.9" ry="2.4" fill="#FFFFFF"/>
+    <circle cx="49.5" cy="59" r="1.9" fill="#3E2314"/>
+    <circle cx="50.2" cy="58.4" r="0.7" fill="#FFFFFF"/>
+
+    <ellipse cx="71" cy="59" rx="5.2" ry="3.4" fill="#111827"/>
+    <ellipse cx="71" cy="59" rx="3.9" ry="2.4" fill="#FFFFFF"/>
+    <circle cx="71.5" cy="59" r="1.9" fill="#3E2314"/>
+    <circle cx="72.2" cy="58.4" r="0.7" fill="#FFFFFF"/>
+
+    <!-- Nose -->
+    <path d="M60 56 L58 68 Q60 70 63 68" stroke="#B47147" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Mustache & Smirk -->
+    <path d="M49 76 Q54 72 60 74 Q66 72 71 75" stroke="#231712" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M54 78 Q61 81 67 77" stroke="#7C3A2D" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Twin Braided Goatee & Beads -->
+    <path d="M57 81 L55 96" stroke="#231712" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M63 81 L65 96" stroke="#231712" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M54 83 Q60 88 66 83" fill="#231712"/>
+    <circle cx="55" cy="95" r="2" fill="#FBBF24"/>
+    <circle cx="65" cy="95" r="2" fill="#F5E6C8"/>
+  </g>
+</svg>

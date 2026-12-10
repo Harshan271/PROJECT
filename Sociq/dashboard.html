@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Dashboard · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="data.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="pdf-reports.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="dashboard" class="workspace" hidden>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="workspace-nav"></div>
+  <main class="app-main" id="main" tabindex="-1">
+    <div class="app-container">
+    <section class="dashboard-heading">
+      <div><p class="eyebrow"><span class="signal"></span> Social intelligence workspace</p><h1>Dashboard</h1><p id="welcome" class="muted">Explore and analyze social media discussions.</p></div>
+    </section>
+    <section class="panel search-panel" aria-labelledby="search-title">
+      <div class="section-heading"><span class="section-icon" aria-hidden="true">⌕</span><div><h2 id="search-title">Search discussions</h2><p>Find conversations by keyword, date, and platform.</p></div></div>
+      <form class="search-form" id="search-form">
+        <label class="field keyword-field"><span>Keyword</span><input type="search" name="q" placeholder="e.g. AI, clean energy, cricket" maxlength="120"></label>
+        <label class="field"><span>From</span><input type="date" name="from"></label>
+        <label class="field"><span>To</span><input type="date" name="to"></label>
+        <label class="field platform-field"><span>Platform</span><input type="text" id="platform-display" value="All platforms" readonly aria-label="Selected platform"><input type="hidden" name="platform" id="platform-filter" value=""></label>
+        <div class="platform-pills" id="platform-pills" role="group" aria-label="Quick platform filter"></div>
+        <button class="btn btn-primary search-submit" type="submit">Search</button>
+      </form>
+      <p class="form-feedback" id="search-feedback" role="status" hidden></p>
+    </section>
+    <section class="results-region" id="search-results" aria-labelledby="results-heading" hidden>
+      <div class="section-row"><div><h2 id="results-heading">Search results</h2><p class="muted" id="results-count" role="status"></p></div><button class="btn btn-outline" id="clear-search" type="button">Clear filters</button></div>
+      <div class="result-list" id="results-list"></div>
+    </section></div>
+  </main>
+</body>
+</html>

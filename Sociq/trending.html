@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring trending topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Trending topics · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="data.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="pdf-reports.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="trending" class="workspace" hidden>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="workspace-nav"></div>
+  <main class="app-main" id="main" tabindex="-1">
+    <div class="app-container">
+      <section class="dashboard-heading">
+        <div>
+          <p class="eyebrow"><span class="signal"></span> Social intelligence workspace</p>
+          <h1>Trending topics</h1>
+          <p class="muted">Ranked by discussion volume on the latest sample date.</p>
+        </div>
+        <div class="date-chip"><span aria-hidden="true">▦</span> <span id="trending-date"></span></div>
+      </section>
+      <section id="trending" class="trending" aria-labelledby="trending-heading">
+        <h2 id="trending-heading" class="visually-hidden">All trending topics</h2>
+        <div class="topics-grid" id="topics"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

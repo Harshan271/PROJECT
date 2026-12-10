@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Create an account · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="public-header"><div class="public-wrap navbar"><a class="brand" href="index.html" aria-label="Sociq home"><img class="brand-logo" src="sociq-logo.png" alt=""><span>Sociq</span></a><a class="btn btn-quiet" href="index.html">Back to home</a></div></header>
+  <main class="auth-layout public-wrap" id="main">
+    <section class="panel auth-card">
+      <h2>Create an account</h2><p class="muted auth-summary">Set up your profile to start exploring discussions.</p>
+      <form id="auth-form" class="stack">
+        <label class="field" for="name"><span>Full name</span><input id="name" name="name" autocomplete="name" placeholder="Jack Sparrow" required maxlength="80"></label>
+        <label class="field" for="email"><span>Email address</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="160"></label>
+        <label class="field" for="password"><span>Password</span><span class="password-field"><input type="password" id="password" name="password" autocomplete="new-password" minlength="8" aria-describedby="password-rule" required><button class="password-toggle" type="button" data-password="password" aria-label="Show password" aria-pressed="false">Show</button></span></label>
+        <small id="password-rule" class="field-help">Use at least 8 characters.</small>
+        <label class="field" for="confirm"><span>Confirm password</span><span class="password-field"><input type="password" id="confirm" name="confirm" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password="confirm" aria-label="Show confirm password" aria-pressed="false">Show</button></span></label>
+        <p class="form-feedback" id="auth-feedback" role="status" hidden></p>
+        <button class="btn btn-primary btn-large full" type="submit">Create account</button>
+      </form>
+      <p class="auth-link">Already registered? <a href="login.html">Log in</a></p>
+      <p class="auth-note">This demo stores the profile in this browser. Use a sample password.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="Sociq is a social media analytics workspace for exploring topics, sentiment and platform activity in a demonstration dataset.">
+  <title>Settings · Sociq</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="data.js" defer></script>
+  <script src="account.js" defer></script>
+  <script src="pdf-reports.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="settings" class="workspace" hidden>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="workspace-nav"></div>
+  <main class="app-main" id="main" tabindex="-1">
+    <div class="app-container">
+      <div class="dashboard-heading">
+        <div>
+          <p class="eyebrow"><span class="signal"></span> Account &amp; Workspace</p>
+          <h1>Settings</h1>
+          <p class="muted">Choose a settings page below to manage your profile, security, workspace pages, download report files, theme, or session.</p>
+        </div>
+      </div>
+
+      <div class="settings-layout">
+        <nav class="panel settings-nav" aria-label="Settings sections" role="tablist">
+          <button type="button" class="settings-tab active" role="tab" aria-selected="true" data-settings-tab="profile">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <span><strong>Profile</strong><small>Name, email &amp; bio</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="password">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <span><strong>Security</strong><small>Change password</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="preferences">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+            </span>
+            <span><strong>Page options</strong><small>Dashboard, Trending &amp; Reports</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="history">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <span><strong>History</strong><small>Previously searched topics</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="reports">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <span><strong>Download report</strong><small>Saved PDF files</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="theme">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+            </span>
+            <span><strong>Theme</strong><small>Dark &amp; Light palettes</small></span>
+          </button>
+
+          <button type="button" class="settings-tab" role="tab" aria-selected="false" data-settings-tab="session">
+            <span class="settings-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </span>
+            <span><strong>Session</strong><small>Log out of workspace</small></span>
+          </button>
+        </nav>
+
+        <div class="settings-panels">
+          <section class="panel settings-panel" data-settings-panel="profile" role="tabpanel" aria-labelledby="profile-title">
+            <div class="settings-identity">
+              <span class="avatar avatar-large" id="settings-avatar" aria-hidden="true"></span>
+              <div>
+                <h2 id="profile-title" class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </span>
+                  Profile information
+                </h2>
+                <p class="muted" id="settings-identity"></p>
+              </div>
+            </div>
+            <form id="profile-form" class="stack">
+              <label class="field"><span>Full name</span><input name="name" autocomplete="name" required maxlength="80"></label>
+              <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+              <label class="field"><span>Bio <small>(optional)</small></span><textarea name="bio" rows="3" maxlength="240" placeholder="A short note about your role or interests"></textarea></label>
+              <p class="form-feedback" id="profile-feedback" role="status" hidden></p>
+              <div><button class="btn btn-primary" type="submit">Save profile</button></div>
+            </form>
+          </section>
+
+          <section class="panel settings-panel" data-settings-panel="password" role="tabpanel" aria-labelledby="password-title" hidden>
+            <h2 id="password-title" class="panel-title-with-icon">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              Change password
+            </h2>
+            <p class="muted">Use at least 8 characters for your new password.</p>
+            <form id="password-form" class="stack">
+              <label class="field" for="current"><span>Current password</span><span class="password-field"><input type="password" id="current" name="current" autocomplete="current-password" required><button class="password-toggle" type="button" data-password="current" aria-label="Show current password" aria-pressed="false">Show</button></span></label>
+              <label class="field" for="new"><span>New password</span><span class="password-field"><input type="password" id="new" name="new" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password="new" aria-label="Show new password" aria-pressed="false">Show</button></span></label>
+              <label class="field" for="confirm"><span>Confirm new password</span><span class="password-field"><input type="password" id="confirm" name="confirm" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password="confirm" aria-label="Show confirm new password" aria-pressed="false">Show</button></span></label>
+              <p class="form-feedback" id="password-feedback" role="status" hidden></p>
+              <div><button class="btn btn-primary" type="submit">Update password</button></div>
+            </form>
+          </section>
+
+          <section class="panel settings-panel" data-settings-panel="preferences" role="tabpanel" aria-labelledby="preferences-title" hidden>
+            <h2 id="preferences-title" class="panel-title-with-icon">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              </span>
+              Page options &amp; preferences
+            </h2>
+            <p class="muted">Configure defaults separately for each workspace page.</p>
+            <form id="preferences-form" class="stack">
+              <div class="pref-group">
+                <h3 class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                  </span>
+                  Dashboard page
+                </h3>
+                <label class="field"><span>Default platform filter</span><select name="platform" id="settings-platform"><option value="">All platforms</option></select></label>
+              </div>
+
+              <div class="pref-group">
+                <h3 class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                  </span>
+                  Trending topics page
+                </h3>
+                <label class="check"><input type="checkbox" name="trend-notices"><span><strong>Trending topic alerts</strong><small>Show a quick link to Trending topics inside workspace Alerts.</small></span></label>
+              </div>
+
+              <div class="pref-group stack">
+                <h3 class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  </span>
+                  Topic Analysis &amp; Digital Insights pages
+                </h3>
+                <label class="field"><span>Default chart metric</span><select name="chart-metric" id="settings-metric"><option value="volume">Discussions</option><option value="engagement">Interactions</option><option value="views">Views</option></select></label>
+                <label class="check"><input type="checkbox" name="sample-notices"><span><strong>Dataset notices</strong><small>Show the latest sample dataset date in workspace Alerts.</small></span></label>
+              </div>
+
+              <p class="form-feedback" id="preferences-feedback" role="status" hidden></p>
+              <div><button class="btn btn-primary" type="submit">Save preferences</button></div>
+            </form>
+          </section>
+
+          <section class="panel settings-panel" data-settings-panel="history" role="tabpanel" aria-labelledby="history-settings-title" hidden>
+            <div class="section-row">
+              <div>
+                <h2 id="history-settings-title" class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </span>
+                  Search history
+                </h2>
+                <p class="muted">Topics matched in your previous dashboard searches.</p>
+              </div>
+              <button class="btn btn-outline" id="clear-history" type="button" hidden>Clear history</button>
+            </div>
+            <div id="settings-history-list" class="history-list"></div>
+          </section>
+
+          <section class="panel settings-panel" data-settings-panel="reports" role="tabpanel" aria-labelledby="reports-settings-title" hidden>
+            <div class="section-row">
+              <div>
+                <h2 id="reports-settings-title" class="panel-title-with-icon">
+                  <span class="icon-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  </span>
+                  Download report
+                </h2>
+                <p class="muted">Reports downloaded as PDF files are stored here so you can reopen or save them anytime.</p>
+              </div>
+              <button class="btn btn-outline" id="clear-pdf-reports" type="button" hidden>Clear all</button>
+            </div>
+            <div id="settings-reports-list" class="history-list"></div>
+          </section>
+
+          <section class="panel settings-panel" data-settings-panel="theme" role="tabpanel" aria-labelledby="theme-title" hidden>
+            <h2 id="theme-title" class="panel-title-with-icon">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+              </span>
+              Theme
+            </h2>
+            <p class="muted">Choose Dark or Light mode and pick a color palette.</p>
+            <div id="settings-theme-picker"></div>
+          </section>
+
+          <section class="panel settings-panel session-panel" data-settings-panel="session" role="tabpanel" aria-labelledby="session-title" hidden>
+            <h2 id="session-title" class="panel-title-with-icon">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+              </span>
+              Session
+            </h2>
+            <p class="muted">Log out of this browser tab and return to the Sociq welcome page.</p>
+            <div><button class="btn btn-outline" type="button" data-logout>Log out</button></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
